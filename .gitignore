@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- C / C++ / 嵌入式 ---
+build/
+cmake-build-*/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+.pio/
+.pioenvs/
+
+# --- 数据与日志 ---
+data/raw/
+*.log
+*.csv
+*.bag
+*.rosbag
+
+# --- 密钥与本地配置 ---
+.env
+*.pem
+secrets/
+
+# --- IDE / 编辑器 ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
